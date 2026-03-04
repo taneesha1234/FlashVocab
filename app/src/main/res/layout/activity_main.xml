@@ -1,0 +1,84 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:background="#F5F0E6"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:padding="28dp"
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:text="FlashVocab"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#5D4037"
+            android:layout_marginBottom="24dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <LinearLayout
+            android:background="#FAF7F0"
+            android:elevation="6dp"
+            android:padding="16dp"
+            android:orientation="vertical"
+            android:layout_marginBottom="30dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <EditText
+                android:id="@+id/searchBar"
+                android:hint="Search a word..."
+                android:textColor="#5D4037"
+                android:backgroundTint="#6B8E23"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+
+            <Button
+                android:id="@+id/btnSearch"
+                android:text="Search"
+                android:textColor="#FFFFFF"
+                android:backgroundTint="#6B8E23"
+                android:layout_marginTop="12dp"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnLearn"
+            android:text="Learn New Words"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#5D4037"
+            android:layout_marginBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+        <Button
+            android:id="@+id/btnQuiz"
+            android:text="Play Quiz Game"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:backgroundTint="#8D6E63"
+            android:layout_marginBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+        <Button
+            android:text="Words Learnt This Week"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#A1887F"
+            android:layout_marginBottom="16dp"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+        <Button
+            android:text="Settings"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#BCAAA4"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"/>
+
+    </LinearLayout>
+</ScrollView>
